@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenge Page - CyberStrike</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <h1>CyberStrike</h1>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="challenge-page">
+            <h2>Challenge: Web Vulnerability Assessment</h2>
+            <div class="challenge-description">
+                <h3>Description</h3>
+                <p>Your task is to find the hidden flag on this website. Try modifying the URL parameters!</p>
+            </div>
+            <div class="challenge-content">
+                <h3>Challenge Content</h3>
+                <p>Explore the website and look for vulnerabilities or hidden information.</p>
+            </div>
+            <div id="paramContent"></div>
+            <div class="challenge-submission">
+                <h3>Submit Flag</h3>
+                <form id="flagForm">
+                    <input type="text" id="flagInput" placeholder="Enter flag here" required>
+                    <button type="submit" class="btn">Submit</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 CyberStrike. All rights reserved.</p>
+    </footer>
+
+    <script src="js/app.clean.js"></script>
+</body>
+</html>

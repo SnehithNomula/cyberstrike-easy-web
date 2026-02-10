@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - CyberStrike</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <h1>🎯 CyberStrike CTF</h1>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="profile.html">Profile</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="dashboard">
+            <h2>📊 Challenge Dashboard</h2>
+            <!-- Flag reveal area (hidden by default, shown only if admin role detected) -->
+            <div id="roleAlert" style="display: none;"></div>
+            <div class="dashboard-grid">
+                <div class="challenge-card">
+                    <h3>🕷️ Web Vulnerability</h3>
+                    <p><strong>Difficulty:</strong> Medium</p>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">Find and exploit web vulnerabilities</p>
+                    <button class="btn">View Challenge</button>
+                </div>
+                <div class="challenge-card">
+                    <h3>🔌 API Security</h3>
+                    <p><strong>Difficulty:</strong> Hard</p>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">Bypass API authentication</p>
+                    <button class="btn">View Challenge</button>
+                </div>
+                <div class="challenge-card">
+                    <h3>🔑 Authentication Bypass</h3>
+                    <p><strong>Difficulty:</strong> Easy</p>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">Discover weak authentication</p>
+                    <button class="btn">View Challenge</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 CyberStrike. All rights reserved.</p>
+    </footer>
+
+    <script src="js/app.clean.js"></script>
+</body>
+</html>

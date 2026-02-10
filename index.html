@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberStrike - CTF Challenge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- cyberstrike{html_c0mm3nt!leak} -->
+    
+    <nav class="navbar">
+        <div class="container">
+            <h1>🎯 CyberStrike CTF</h1>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="hero">
+            <h2>🔐 CyberStrike CTF Challenge</h2>
+            <p>Test your cybersecurity skills in a real-world web application. Find hidden flags, exploit vulnerabilities, and prove your expertise.</p>
+            <button class="btn" onclick="document.querySelector('.content').scrollIntoView({behavior: 'smooth'});">Learn More</button>
+        </section>
+
+        <section class="content">
+            <h3>🎮 Welcome to CyberStrike</h3>
+            <p>CyberStrike is a comprehensive web-based Capture The Flag (CTF) challenge designed to teach and test real-world cybersecurity skills. As a participant, your mission is to explore this web application, identify security vulnerabilities, and capture hidden flags.</p>
+            
+            <h3 style="margin-top: 2rem;">🎯 What You'll Learn</h3>
+            <p>This challenge covers essential web security concepts including:</p>
+            <ul style="margin-left: 2rem; margin-top: 1rem;">
+                <li style="margin: 0.5rem 0;">Information disclosure and data leakage</li>
+                <li style="margin: 0.5rem 0;">Access control vulnerabilities</li>
+                <li style="margin: 0.5rem 0;">Authentication and authorization flaws</li>
+                <li style="margin: 0.5rem 0;">Client-side security weaknesses</li>
+                <li style="margin: 0.5rem 0;">Web application enumeration techniques</li>
+            </ul>
+
+            <h3 style="margin-top: 2rem;">🔍 Getting Started</h3>
+            <p>Begin your investigation by exploring the application. Use browser developer tools, analyze network requests, inspect HTML and JavaScript code, and look for hidden endpoints. Remember, attackers don't follow the obvious path—neither should you!</p>
+            
+            <div style="background: linear-gradient(135deg, rgba(0, 212, 255, 0.1) 0%, rgba(255, 0, 110, 0.1) 100%); border-left: 4px solid var(--accent-color); padding: 1.5rem; margin-top: 2rem; border-radius: 8px;">
+                <p style="color: var(--text-secondary);"><strong>💡 Pro Tips:</strong></p>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem; color: var(--text-secondary);">
+                    <li>Open the browser console (F12) for hints</li>
+                    <li>Check the page source code for comments</li>
+                    <li>Examine all files and directories</li>
+                    <li>Modify URL parameters and cookies</li>
+                    <li>Look for backup files and hidden paths</li>
+                </ul>
+            </div>
+
+            <h3 style="margin-top: 2rem;">🚀 Ready to Begin?</h3>
+            <p>If you're a registered user, log in to access the dashboard and challenges. Otherwise, start by exploring this application and see what you can discover!</p>
+            
+            <button class="btn" onclick="window.location.href='login.html'" style="margin-top: 1rem;">Go to Login</button>
+            <button class="btn" onclick="window.location.href='dashboard.html'" style="margin-top: 1rem;">View Dashboard</button>
+        </section>
+
+        <section class="content" style="margin-top: 2rem; background: linear-gradient(135deg, rgba(255, 0, 110, 0.05) 0%, rgba(0, 212, 255, 0.05) 100%);">
+            <h3>📋 Rules & Guidelines</h3>
+            <ul style="margin-left: 2rem; color: var(--text-secondary);">
+                <li style="margin: 0.7rem 0;"><strong>Ethical Hacking Only:</strong> These techniques should only be used on authorized systems</li>
+                <li style="margin: 0.7rem 0;"><strong>For Learning:</strong> This platform is designed for educational purposes</li>
+                <li style="margin: 0.7rem 0;"><strong>Flag Format:</strong> Look for flags in the format: <code>cyberstrike{...}</code></li>
+                <li style="margin: 0.7rem 0;"><strong>No Automated Tools:</strong> Use manual techniques and browser tools only</li>
+                <li style="margin: 0.7rem 0;"><strong>Respect the Challenge:</strong> The fun is in the discovery!</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 CyberStrike CTF | Ethical Hacking Challenge Platform</p>
+        <p style="font-size: 0.85rem; color: var(--text-secondary);">Made for cybersecurity learning and skill development</p>
+    </footer>
+
+    <script src="js/app.clean.js"></script>
+</body>
+</html>

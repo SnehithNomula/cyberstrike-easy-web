@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /admin
+Disallow: /secret-area.html
+Disallow: /api/
+Allow: /
+
+# Hint: Check the admin panel for more information
